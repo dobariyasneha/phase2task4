@@ -1,0 +1,6 @@
+city,product,price,quantity,status
+Delhi,Pen,10,5,completed
+Mumbai,Book,100,2,completed
+Delhi,Bag,500,1,cancelled
+Mumbai,Pen,10,10,completed
+Delhi,Book,100,3,completed
